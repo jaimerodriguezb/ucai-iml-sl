@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /home/jaime/Projects/maia 2>&1)",
+      "Read(//home/jaime/Projects/maia/**)",
+      "Bash(/home/jaime/Projects/maia/.venv/bin/python --version)",
+      "Read(//home/jaime/Projects/maia/.venv/lib/**)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)"
+    ]
+  }
+}
